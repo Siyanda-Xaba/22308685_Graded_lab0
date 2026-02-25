@@ -1,0 +1,42 @@
+body{
+    border: black solid 2px;
+    font-family:"Comic Sans MS", cursive, sans-serif;
+}
+.id {
+    background-color: yellow;
+}
+span.class{
+    font-style: italic;
+    display: block;
+}
+div{
+    border: black solid 2px;
+}
+#H{
+    width: 33.33%;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: right;
+}
+.id:nth-child(2), #class:nth-child(3){
+    display: inline-flex;
+}
+ #class:nth-child(3){
+    text-align: left;
+    width:calc(32.1cm);
+    
+ }
+
+#class{
+    max-width: 100%;
+}
+div:nth-child(2){
+    text-align: right;
+}
+
+div.class > span {
+  justify-self: end;
+}
+
+
+
